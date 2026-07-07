@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Distill report</title>
+  <style>
+    body { font-family: system-ui, sans-serif; color: #16221e; margin: 40px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+    th, td { border-bottom: 1px solid #ddd; padding: 10px; text-align: left; }
+    .hero { font-size: 40px; font-weight: 800; }
+  </style>
+</head>
+<body>
+  <div class="hero">{{ report.savings_percent }}% cheaper</div>
+  <p>Dataset stats, curation funnel, eval delta, and projected savings.</p>
+  <table>
+    <tr><th>Metric</th><th>Value</th></tr>
+    <tr><td>Conversations</td><td>{{ report.status.conversations }}</td></tr>
+    <tr><td>Curation</td><td>{{ report.status.curation }}</td></tr>
+    <tr><td>Splits</td><td>{{ report.status.splits }}</td></tr>
+    {% if report.eval %}
+    <tr><td>Win / tie / loss</td><td>{{ report.eval.win }} / {{ report.eval.tie }} / {{ report.eval.loss }}</td></tr>
+    <tr><td>Cost before / after</td><td>${{ report.eval.cost_before }} / ${{ report.eval.cost_after }}</td></tr>
+    {% endif %}
+  </table>
+</body>
+</html>
