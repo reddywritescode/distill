@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"How much does the optimized path save?"},{"role":"assistant","content":"The optimized path saves roughly 93 percent per thousand requests."}],"expected_status":"kept"}

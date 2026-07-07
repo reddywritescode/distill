@@ -1,0 +1,1 @@
+{"model":"gpt-4o-mini","messages":[{"role":"user","content":"Prepare a compact answer for a cheaper model."},{"role":"assistant","content":"Use concise steps and preserve the user-visible decision."}],"expected_status":"kept"}

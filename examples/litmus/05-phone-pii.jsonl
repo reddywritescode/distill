@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"Call me at 415-555-1212 with the migration status."},{"role":"assistant","content":"I cannot call, but the migration is 80 percent complete."}],"expected_status":"kept"}

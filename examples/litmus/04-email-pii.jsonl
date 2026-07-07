@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"Email jane@example.com the incident summary."},{"role":"assistant","content":"I will draft a summary without exposing jane@example.com."}],"expected_status":"kept"}

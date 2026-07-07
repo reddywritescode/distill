@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"Invoice card 4242 4242 4242 4242 failed."},{"role":"assistant","content":"Ask the customer to update billing details securely."}],"expected_status":"kept"}

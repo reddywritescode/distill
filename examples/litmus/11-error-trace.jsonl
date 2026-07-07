@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"Why did the integration fail?"},{"role":"assistant","content":"Traceback error: undefined variable in connector."}],"expected_status":"low_quality"}

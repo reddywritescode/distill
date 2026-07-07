@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"How do I reset SSO for a locked user?"},{"role":"assistant","content":"Open Admin, revoke the stale SAML session, then send a password reset link."}],"expected_status":"kept"}

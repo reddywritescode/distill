@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"The failing key is sk-testkey1234567890, explain the auth error."},{"role":"assistant","content":"Rotate that key and check the provider scope."}],"expected_status":"kept"}

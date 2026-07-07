@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"Explain backup restore validation for enterprise customers in detail."},{"role":"assistant","content":"Restore into a staging workspace, compare record counts, verify attachment checksums, inspect audit logs, and document signoff."}],"expected_status":"kept"}

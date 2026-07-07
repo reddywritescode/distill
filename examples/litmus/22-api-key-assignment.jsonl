@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"TOKEN_SECRET=abcd1234efgh5678 was printed in logs."},{"role":"assistant","content":"Treat it as exposed, rotate it, and redact the log sink."}],"expected_status":"kept"}

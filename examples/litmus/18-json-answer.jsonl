@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"Return JSON for ticket priority."},{"role":"assistant","content":"{\"priority\":\"high\",\"reason\":\"production outage\"}"}],"expected_status":"kept"}

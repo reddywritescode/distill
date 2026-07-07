@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"Summarize the tool result for a deploy."},{"role":"assistant","content":"Deploy completed in 8 minutes, two warnings were non-blocking, and rollback is available."}],"expected_status":"kept"}

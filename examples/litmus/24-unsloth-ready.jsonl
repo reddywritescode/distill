@@ -1,0 +1,1 @@
+{"model":"gpt-4o-mini","messages":[{"role":"user","content":"Make this local LoRA training example useful."},{"role":"assistant","content":"Keep the instruction paired with a direct, domain-specific response."}],"expected_status":"kept"}

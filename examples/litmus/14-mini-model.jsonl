@@ -1,0 +1,1 @@
+{"model":"gpt-4o-mini","messages":[{"role":"user","content":"Classify this ticket as billing or auth."},{"role":"assistant","content":"Billing, because the user asks about invoice tax."}],"expected_status":"kept"}

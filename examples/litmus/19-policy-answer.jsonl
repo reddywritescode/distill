@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"Can a contractor export all workspace data?"},{"role":"assistant","content":"No. Export requires owner role and an audit event is recorded."}],"expected_status":"kept"}

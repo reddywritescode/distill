@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"system","content":"You are support."},{"role":"user","content":"Can I move a workspace to SAML?"},{"role":"assistant","content":"Yes, enable SAML in Enterprise settings."},{"role":"user","content":"Will users be logged out?"},{"role":"assistant","content":"Existing sessions remain until policy enforcement."}],"expected_status":"kept"}

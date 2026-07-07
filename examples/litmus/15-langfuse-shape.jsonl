@@ -1,0 +1,1 @@
+{"model":"gpt-4o","input":"Draft onboarding steps for a new admin.","output":"Create the user, assign admin role, and verify audit log access.","expected_status":"kept"}

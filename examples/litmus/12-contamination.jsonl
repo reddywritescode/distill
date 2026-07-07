@@ -1,0 +1,1 @@
+{"model":"gpt-4o","messages":[{"role":"user","content":"Summarize ACME's refund policy."},{"role":"assistant","content":"ACME refunds annual plans within 30 days."}],"expected_status":"decontaminated"}
