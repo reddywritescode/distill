@@ -1,0 +1,3 @@
+Eval delta
+61.2% win / 22.4% tie / 16.4% loss
+before vs after

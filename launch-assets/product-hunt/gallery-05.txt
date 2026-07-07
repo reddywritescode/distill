@@ -1,0 +1,3 @@
+Comparison
+Self-hosted glue: logs -> FT -> eval -> cost
+not another dashboard

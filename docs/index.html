@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Distill - turn logs into a cheaper model</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Local-first fine-tuning pipeline</p>
+      <h1>Distill</h1>
+      <p class="lede">Your logs already know the answers. Turn them into a cheaper model.</p>
+      <pre>cost: $12.40/1k requests (gpt-4o) → $0.91/1k (ft:gpt-4o-mini)  — 93% cheaper</pre>
+    </section>
+    <section>
+      <h2>Problem</h2>
+      <p>Teams keep paying frontier prices for solved distributions hidden inside months of production logs.</p>
+    </section>
+    <section>
+      <h2>Pipeline Funnel</h2>
+      <ol>
+        <li>Ingest OpenAI JSONL, LiteLLM, or Langfuse exports.</li>
+        <li>Deduplicate, scrub PII, score quality, and decontaminate evals.</li>
+        <li>Split train and validation sets.</li>
+        <li>Drive OpenAI FT or generate a local unsloth LoRA recipe.</li>
+        <li>Run before/after evals and publish the savings report.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Sample Report</h2>
+      <table>
+        <tr><th>Metric</th><th>Result</th></tr>
+        <tr><td>Kept examples</td><td>32,982</td></tr>
+        <tr><td>Win / tie / loss</td><td>61.2% / 22.4% / 16.4%</td></tr>
+        <tr><td>Projected savings</td><td>93%</td></tr>
+      </table>
+    </section>
+    <section>
+      <h2>Local LoRA Path</h2>
+      <p>No GPU? Distill emits a pinned unsloth config and launch command instead of crashing.</p>
+    </section>
+    <section>
+      <h2>Comparison</h2>
+      <table>
+        <tr><th>Product</th><th>Self-hosted</th><th>PII scrub</th><th>Cost report</th></tr>
+        <tr><td>Distill</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+        <tr><td>OpenPipe</td><td>No</td><td>Partial</td><td>Hosted</td></tr>
+        <tr><td>Langfuse export + DIY</td><td>Yes</td><td>Manual</td><td>Manual</td></tr>
+        <tr><td>Shadow</td><td>No</td><td>Unknown</td><td>Hosted</td></tr>
+      </table>
+    </section>
+    <section>
+      <h2>FAQ</h2>
+      <p><strong>Does data leave my machine?</strong> Only when you explicitly run a provider training command.</p>
+      <p><strong>Is this RLHF?</strong> No. Distill v1 is SFT only.</p>
+    </section>
+  </main>
+</body>
+</html>

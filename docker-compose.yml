@@ -1,0 +1,9 @@
+services:
+  distill:
+    build: .
+    working_dir: /work
+    volumes:
+      - .:/work
+    environment:
+      DISTILL_MOCK_PROVIDER: "1"
+    command: ["status"]
